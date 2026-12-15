@@ -22,7 +22,7 @@ Li##ka Monika    50 2026-11-23
 Wó##ik Agnieszka 50 2026-11-23 Ku##io
 ```
 
-## Klasa C -> 8
+## Klasa C -> 9
 ```
 Fi##ut Piotr    50 2026-11-25
 Go##er Dorota   50 2026-11-18
@@ -30,6 +30,7 @@ Ju##ka Sylwia   50 2026-11-30 Dę##ga
 Ma##ka Anna     50 2026-11-23 My##ch
 Ma##ek Paweł    50 2026-11-24
 Ry##Ki Mariusz  50 2026-11-19
+Sł##ka Joanna   50 2026-12-14 wplata od Pe#ka Grzgorz
 St##ak Waldemar 50 2026-11-20
 Za##na Dominika 50 2026-11-20
 ```
