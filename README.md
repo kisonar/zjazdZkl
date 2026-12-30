@@ -1,8 +1,13 @@
 # Zjazd
 
+## Termin
+2027.07.31 + afterparty 2027.08.01
+
+## Uczestnicy
+
 Nazwisko | Imię | Kwota | Data | Notki np nazwisko po mężu
 
-## Klasa A -> 7
+### Klasa A -> 7
 ```
 An##cz Sławomir  50 2026-11-23
 Mi##ał Marcin    50 2026-11-21
@@ -14,7 +19,7 @@ St##ak Agnieszka 50 2026-11-24 Ma##ek
 
 ```
 
-## Klasa B -> 4
+### Klasa B -> 4
 ```
 Ci##ki Krystian  50 2026-11-25
 Ja##ki Łukasz    50 2026-11-23
@@ -22,7 +27,7 @@ Li##ka Monika    50 2026-11-23
 Wó##ik Agnieszka 50 2026-11-23 Ku##io
 ```
 
-## Klasa C -> 9
+### Klasa C -> 9
 ```
 Fi##ut Piotr    50 2026-11-25
 Go##er Dorota   50 2026-11-18
