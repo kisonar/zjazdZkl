@@ -16,7 +16,6 @@ Po##wa Maciej	 50 2026-11-19
 Ry##ki Sebastian 50 2026-11-18
 Si##da Joanna	 50 2026-11-18 Pi##ka - wpłata od Ma###ka Julia
 St##ak Agnieszka 50 2026-11-24 Ma##ek 
-
 ```
 
 ### Klasa B -> 4
