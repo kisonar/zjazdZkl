@@ -11,10 +11,10 @@ Nazwisko | Imię | Kwota | Data | Notki np nazwisko po mężu
 ```
 An##cz Sławomir  50 2026-11-23
 Mi##ał Marcin    50 2026-11-21
-Mi##ta Piotr	   50 2026-11-18
-Po##wa Maciej	   50 2026-11-19
+Mi##ta Piotr.    50 2026-11-18
+Po##wa Maciej    50 2026-11-19
 Ry##ki Sebastian 50 2026-11-18
-Si##da Joanna	   50 2026-11-18 Pi##ka - wpłata od Ma###ka Julia
+Si##da Joanna.   50 2026-11-18 Pi##ka - wpłata od Ma###ka Julia
 St##ak Agnieszka 50 2026-11-24 Ma##ek
 Tu##ek Tomasz    50 2026-12-31
 ```
